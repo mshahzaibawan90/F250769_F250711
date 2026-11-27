@@ -28,6 +28,6 @@ int main() {
 	GameEngine::destroyInstance();
 	cout << "\n  Thanks for playing THE LOCKER HEIST. Goodbye, Detective!\n";
 
-
+	system("pause");
 	return 0;
 }
